@@ -1,0 +1,51 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/DhammaAtlas/dhamma-ontology/schema/ontology.schema.json",
+  "title": "DhammaAtlas Ontology Registry",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "tier",
+    "source_release",
+    "source_commit",
+    "source_sha256",
+    "count",
+    "concepts"
+  ],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "tier": { "enum": ["canonical", "contextual_phrase"] },
+    "source_release": { "type": "string", "minLength": 1 },
+    "source_commit": { "type": "string", "pattern": "^[0-9a-f]{40}$" },
+    "source_sha256": { "type": "string", "pattern": "^[0-9a-f]{64}$" },
+    "count": { "type": "integer", "minimum": 1 },
+    "concepts": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["id", "type", "tier", "names", "romanized_aliases"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+          "type": { "enum": ["Concept", "Person"] },
+          "tier": { "enum": ["canonical", "contextual_phrase"] },
+          "names": {
+            "type": "object",
+            "required": ["pi", "si", "en"],
+            "properties": {
+              "pi": { "type": "string", "minLength": 1 },
+              "si": { "type": "string", "minLength": 1 },
+              "en": { "type": "string", "minLength": 1 }
+            },
+            "additionalProperties": false
+          },
+          "romanized_aliases": {
+            "type": "array",
+            "items": { "type": "string", "minLength": 1 }
+          }
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

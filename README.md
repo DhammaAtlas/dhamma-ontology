@@ -1,24 +1,40 @@
-# Dhamma Ontology
+# Dhamma Ontology (`@dhamma-atlas/ontology`)
 
-> **Status:** Planned / Incubation (Private)
+> **Status:** Active v0.1 (Private) · Pinned to `tipitaka-release-assets` **v151**
 
-A planned shared canonical Buddhist concept ontology, ASCII entity-ID registry, and multilingual headword specification for the **DhammaAtlas** ecosystem.
+Shared canonical Buddhist concept ontology, stable ASCII entity-ID registry, and multilingual headword lookup package for the **DhammaAtlas** ecosystem.
 
-## Why this repository exists
+## Current Verified Inventory (v151 Pin)
 
-Canonical headwords and strict bilingual matching rules are currently incubated inside [	ipitaka-knowledge-graph](https://github.com/DhammaAtlas/tipitaka-knowledge-graph) (203 canonical concepts across 13 indexed Buddha Jayanthi Tipiṭaka books) and pinned read-only by [waharaka-deshana-cosmos](https://github.com/DhammaAtlas/waharaka-deshana-cosmos).
+| Tier | Count | Artifact |
+| --- | ---: | --- |
+| Canonical concepts & figures | **203** | [`ontology/canonical-concepts.json`](ontology/canonical-concepts.json) |
+| Contextual phrases (separated) | **82** | [`ontology/contextual-phrases.json`](ontology/contextual-phrases.json) |
+| Cryptographic manifest | SHA-256 pinned | [`ontology/manifest.json`](ontology/manifest.json) |
+| JSON Schema (Draft 2020-12) | Validated | [`schema/ontology.schema.json`](schema/ontology.schema.json) |
 
-This repository is reserved for extracting that ontology into a versioned, independently testable package once a third corpus needs shared canonical concept releases.
+All records are deterministically decoded from the immutable, quote-free `data/core_graph.json` published in [`DhammaAtlas/tipitaka-release-assets`](https://github.com/DhammaAtlas/tipitaka-release-assets) (commit `39a0544c07c44a73c3fb78d494e302c4548f5452`). No primary-source prose is copied.
 
-## Core design principles
+## Core Design Principles
 
-- **Stable ASCII entity IDs** (e.g. `nibbana`, `tanha`, `dukkha`, `sati`, `jati`) paired with intact Sinhala-script Pāli, Romanized Pāli, Sinhala, and English display labels.
-- **Canonical vs. contextual separation:** keep broad canonical concepts distinct from narrower contextual phrase nodes.
-- **Strict bilingual evidence gates:** never equate a single-language gloss with a verified canonical attestation; quarantine ambiguous lexical matches.
-- **Cryptographic pinning:** publish deterministic, quote-free JSON manifests with SHA-256 verification.
+- **Stable ASCII entity IDs** (`^[a-z0-9_]+$`, e.g. `nibbana`, `tanha`, `dukkha`, `sati`, `jati`) paired with NFC-normalized Sinhala-script Pāli (`pi`), Sinhala (`si`), English (`en`), and `romanized_aliases`.
+- **Canonical vs. contextual separation:** canonical concepts and narrower contextual phrases are stored in separate artifacts with zero ID overlap.
+- **Cryptographic provenance:** `npm run verify` replays the pinned upstream SHA-256 digest and fails closed on any drift or tampering.
 
-## Activation checklist
+## Usage (Zero Dependencies, Node 22+)
 
-- [ ] Define versioned schema for entities, aliases, headword matchers, and deprecation rules.
-- [ ] Extract canonical headword definitions from `tipitaka-knowledge-graph/scripts/ontology_headwords.py` without breaking existing IDs.
-- [ ] Publish reproducible verification tests and manifest checksums consumed by downstream DhammaAtlas repos.
+```js
+import { getConcept, searchConcepts, verifyOntologyIntegrity } from '@dhamma-atlas/ontology';
+
+const nibbana = getConcept('nibbana');
+const matches = searchConcepts('තණ්හා');
+const integrity = verifyOntologyIntegrity();
+```
+
+## Reproduce & Verify
+
+```sh
+npm run build   # Fetch pinned core_graph.json, verify SHA-256, regenerate ontology/*
+npm run verify  # Fail-closed drift check against pinned upstream asset
+npm test        # Run schema, script, disjointness, search, and SHA-256 integrity tests
+```

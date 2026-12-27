@@ -1,0 +1,28 @@
+{
+  "schema_version": 1,
+  "package_version": "0.1.0",
+  "pinned_source": {
+    "repository": "DhammaAtlas/tipitaka-release-assets",
+    "release": "v151",
+    "commit": "39a0544c07c44a73c3fb78d494e302c4548f5452",
+    "path": "data/core_graph.json",
+    "url": "https://raw.githubusercontent.com/DhammaAtlas/tipitaka-release-assets/39a0544c07c44a73c3fb78d494e302c4548f5452/data/core_graph.json",
+    "sha256": "f61b05bca0492ddb91f631c353572d12a94cea346351efdda2ffa781267e4322"
+  },
+  "core_build_id": "5218867f82b1b5a23f300ab78c1052465dcb0b958fc83f2c51f7cbb106076e99",
+  "counts": {
+    "canonical": 203,
+    "contextual_phrase": 82,
+    "total": 285
+  },
+  "artifacts": {
+    "canonical-concepts.json": {
+      "bytes": 62944,
+      "sha256": "23c869faf78d724c861f815b5d567f5bcff2844dd71ef5d0d89b168cec5c5db9"
+    },
+    "contextual-phrases.json": {
+      "bytes": 29272,
+      "sha256": "28f9fd1b44117a8f4f2339994624471dfb3ce1c9a938b3add2c52e862b0b8aab"
+    }
+  }
+}

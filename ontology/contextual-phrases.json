@@ -1,0 +1,1076 @@
+{
+  "schema_version": 1,
+  "tier": "contextual_phrase",
+  "source_release": "v151",
+  "source_commit": "39a0544c07c44a73c3fb78d494e302c4548f5452",
+  "source_sha256": "f61b05bca0492ddb91f631c353572d12a94cea346351efdda2ffa781267e4322",
+  "count": 82,
+  "concepts": {
+    "abandon_anger": {
+      "id": "abandon_anger",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "කොධප්පහානං",
+        "si": "ක්‍රෝධය පහ කිරීම",
+        "en": "Abandon Anger"
+      },
+      "romanized_aliases": [
+        "kodhappahānaṃ"
+      ]
+    },
+    "abandon_aversion": {
+      "id": "abandon_aversion",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "දොසප්පහානං",
+        "si": "ද්වේෂය පහ කිරීම",
+        "en": "Abandon Aversion"
+      },
+      "romanized_aliases": [
+        "dosappahānaṃ"
+      ]
+    },
+    "abandon_greed": {
+      "id": "abandon_greed",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "ලොභප්පහානං",
+        "si": "ලෝභය පහ කිරීම",
+        "en": "Abandon Greed"
+      },
+      "romanized_aliases": [
+        "lobhappahānaṃ"
+      ]
+    },
+    "abandon_i_am_conceit": {
+      "id": "abandon_i_am_conceit",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "අස්මිමානප්පහානං",
+        "si": "අස්මිමානය දුරු කිරීම",
+        "en": "Abandon I Am Conceit"
+      },
+      "romanized_aliases": [
+        "asmimānappahānaṃ"
+      ]
+    },
+    "accumulating_evil": {
+      "id": "accumulating_evil",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "පාපස්ස උපචයො",
+        "si": "අකුසල් රැස් කිරීම",
+        "en": "Accumulating Evil"
+      },
+      "romanized_aliases": [
+        "pāpassa upacayo"
+      ]
+    },
+    "accumulating_merit": {
+      "id": "accumulating_merit",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "පුඤ්ඤස්ස උපචයො",
+        "si": "පින් රැස් කිරීම",
+        "en": "Accumulating Merit"
+      },
+      "romanized_aliases": [
+        "puññassa upacayo"
+      ]
+    },
+    "acquisitions": {
+      "id": "acquisitions",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "උපධි",
+        "si": "උපධි",
+        "en": "Acquisitions"
+      },
+      "romanized_aliases": [
+        "upadhi"
+      ]
+    },
+    "affection": {
+      "id": "affection",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "පෙම",
+        "si": "ප්‍රේමයට බැඳීම",
+        "en": "Affection"
+      },
+      "romanized_aliases": [
+        "pema"
+      ]
+    },
+    "akkodha": {
+      "id": "akkodha",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "අක්කොධ",
+        "si": "අක්‍රෝධය",
+        "en": "Akkodha"
+      },
+      "romanized_aliases": [
+        "akkodha"
+      ]
+    },
+    "all_door_restraint": {
+      "id": "all_door_restraint",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "සබ්බත්ථ සංවරො",
+        "si": "සියලු දොර සංවරය",
+        "en": "All Door Restraint"
+      },
+      "romanized_aliases": [
+        "sabbattha saṃvaro"
+      ]
+    },
+    "austerity": {
+      "id": "austerity",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "තපො",
+        "si": "තපස",
+        "en": "Austerity"
+      },
+      "romanized_aliases": [
+        "tapo"
+      ]
+    },
+    "bad_destiny": {
+      "id": "bad_destiny",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "දුග්ගති",
+        "si": "දුගතිය",
+        "en": "Bad Destiny"
+      },
+      "romanized_aliases": [
+        "duggati"
+      ]
+    },
+    "buddha_teaching": {
+      "id": "buddha_teaching",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "බුද්ධාන සාසනං",
+        "si": "බුදුවරුන්ගේ අනුශාසනාව",
+        "en": "Buddha Teaching"
+      },
+      "romanized_aliases": [
+        "buddhāna sāsanaṃ"
+      ]
+    },
+    "calm": {
+      "id": "calm",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "උපසම",
+        "si": "සන්සුන් බව",
+        "en": "Calm"
+      },
+      "romanized_aliases": [
+        "upasama"
+      ]
+    },
+    "cessation_of_clinging": {
+      "id": "cessation_of_clinging",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "උපාදානනිරොධ",
+        "si": "උපාදාන නිරෝධය",
+        "en": "Cessation Of Clinging"
+      },
+      "romanized_aliases": [
+        "upādānanirodha"
+      ]
+    },
+    "clear_mind": {
+      "id": "clear_mind",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "පසන්නචිත්තං",
+        "si": "පැහැදුණු සිත",
+        "en": "Clear Mind"
+      },
+      "romanized_aliases": [
+        "pasannacittaṃ"
+      ]
+    },
+    "clear_mind_deeds": {
+      "id": "clear_mind_deeds",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "පසන්නමනසා කතකායවචීකම්මං",
+        "si": "පහන් සිතින් කරන කාය වාග් ක්‍රියා",
+        "en": "Clear Mind Deeds"
+      },
+      "romanized_aliases": [
+        "pasannamanasā katakāyavacīkammaṃ"
+      ]
+    },
+    "clear_water": {
+      "id": "clear_water",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "විප්පසන්නං උදකං",
+        "si": "පැහැදිලි ජලය",
+        "en": "Clear Water"
+      },
+      "romanized_aliases": [
+        "vippasannaṃ udakaṃ"
+      ]
+    },
+    "conditioned_escape": {
+      "id": "conditioned_escape",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "සඞ්ඛතස්ස නිස්සරණං",
+        "si": "සංස්කෘතයෙන් නිස්සරණය",
+        "en": "Conditioned Escape"
+      },
+      "romanized_aliases": [
+        "saṅkhatassa nissaraṇaṃ"
+      ]
+    },
+    "conquest_others": {
+      "id": "conquest_others",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "පරෙ ජයති",
+        "si": "අනුන් පරදවීම",
+        "en": "Conquest Others"
+      },
+      "romanized_aliases": [
+        "pare jayati"
+      ]
+    },
+    "corrupt_mind_deeds": {
+      "id": "corrupt_mind_deeds",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "පදුට්ඨමනසා කතකායවචීකම්මං",
+        "si": "දූෂිත සිතින් කරන කාය වාග් ක්‍රියා",
+        "en": "Corrupt Mind Deeds"
+      },
+      "romanized_aliases": [
+        "paduṭṭhamanasā katakāyavacīkammaṃ"
+      ]
+    },
+    "corrupted_mind": {
+      "id": "corrupted_mind",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "පදුට්ඨචිත්තං",
+        "si": "දූෂිත සිත",
+        "en": "Corrupted Mind"
+      },
+      "romanized_aliases": [
+        "paduṭṭhacittaṃ"
+      ]
+    },
+    "cutting_lust_aversion": {
+      "id": "cutting_lust_aversion",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "රාගදොසච්ඡෙදො",
+        "si": "රාග ද්වේෂ සිඳීම",
+        "en": "Cutting Lust Aversion"
+      },
+      "romanized_aliases": [
+        "rāgadosacchedo"
+      ]
+    },
+    "dearness": {
+      "id": "dearness",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "පිය",
+        "si": "ප්‍රිය දේට බැඳීම",
+        "en": "Dearness"
+      },
+      "romanized_aliases": [
+        "piya"
+      ]
+    },
+    "defeat": {
+      "id": "defeat",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "පරාජය",
+        "si": "පරාජය",
+        "en": "Defeat"
+      },
+      "romanized_aliases": [
+        "parājaya"
+      ]
+    },
+    "ending_suffering": {
+      "id": "ending_suffering",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "දුක්ඛස්සන්ත",
+        "si": "දුක කෙළවර කිරීම",
+        "en": "Ending Suffering"
+      },
+      "romanized_aliases": [
+        "dukkhassanta"
+      ]
+    },
+    "false_speech": {
+      "id": "false_speech",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "මුසාවාද",
+        "si": "බොරු කීම",
+        "en": "False Speech"
+      },
+      "romanized_aliases": [
+        "musāvāda"
+      ]
+    },
+    "fear": {
+      "id": "fear",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "භය",
+        "si": "බිය",
+        "en": "Fear"
+      },
+      "romanized_aliases": [
+        "bhaya"
+      ]
+    },
+    "fragrant_flower": {
+      "id": "fragrant_flower",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "සගන්ධකං පුප්ඵං",
+        "si": "සුවඳැති මල",
+        "en": "Fragrant Flower"
+      },
+      "romanized_aliases": [
+        "sagandhakaṃ pupphaṃ"
+      ]
+    },
+    "gladness": {
+      "id": "gladness",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "පාමොජ්ජ",
+        "si": "සතුට",
+        "en": "Gladness"
+      },
+      "romanized_aliases": [
+        "pāmojja"
+      ]
+    },
+    "good_destiny": {
+      "id": "good_destiny",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "සුගති",
+        "si": "සුගතිය",
+        "en": "Good Destiny"
+      },
+      "romanized_aliases": [
+        "sugati"
+      ]
+    },
+    "good_speech_with_practice": {
+      "id": "good_speech_with_practice",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "සුභාසිතං පටිපජ්ජතො",
+        "si": "පිළිපදින සුභාෂිතය",
+        "en": "Good Speech With Practice"
+      },
+      "romanized_aliases": [
+        "subhāsitaṃ paṭipajjato"
+      ]
+    },
+    "good_speech_without_practice": {
+      "id": "good_speech_without_practice",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "සුභාසිතං අප්පටිපජ්ජතො",
+        "si": "පිළිපැදීමෙන් තොර සුභාෂිතය",
+        "en": "Good Speech Without Practice"
+      },
+      "romanized_aliases": [
+        "subhāsitaṃ appaṭipajjato"
+      ]
+    },
+    "grief": {
+      "id": "grief",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "සොක",
+        "si": "ශෝකය",
+        "en": "Grief"
+      },
+      "romanized_aliases": [
+        "soka"
+      ]
+    },
+    "harm": {
+      "id": "harm",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "අනත්ථ",
+        "si": "හානිය",
+        "en": "Harm"
+      },
+      "romanized_aliases": [
+        "anattha"
+      ]
+    },
+    "heedful_meditation": {
+      "id": "heedful_meditation",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "අප්පමත්තස්ස ඣානං",
+        "si": "අප්‍රමාදයෙන් භාවනා කිරීම",
+        "en": "Heedful Meditation"
+      },
+      "romanized_aliases": [
+        "appamattassa jhānaṃ"
+      ]
+    },
+    "knowing_cessation": {
+      "id": "knowing_cessation",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "නිරොධජානනං",
+        "si": "ප්‍රත්‍ය නිරෝධය දැනීම",
+        "en": "Knowing Cessation"
+      },
+      "romanized_aliases": [
+        "nirodhajānanaṃ"
+      ]
+    },
+    "knowing_conditionality": {
+      "id": "knowing_conditionality",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "පච්චයජානනං",
+        "si": "ප්‍රත්‍යය දැනීම",
+        "en": "Knowing Conditionality"
+      },
+      "romanized_aliases": [
+        "paccayajānanaṃ"
+      ]
+    },
+    "laziness": {
+      "id": "laziness",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "කුසීතතා",
+        "si": "අලස බව",
+        "en": "Laziness"
+      },
+      "romanized_aliases": [
+        "kusītatā"
+      ]
+    },
+    "mara_bondage": {
+      "id": "mara_bondage",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "මාරබන්ධන",
+        "si": "මාර බන්ධනය",
+        "en": "Mara Bondage"
+      },
+      "romanized_aliases": [
+        "mārabandhana"
+      ]
+    },
+    "meaningful_words": {
+      "id": "meaningful_words",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "අත්ථපදං",
+        "si": "අර්ථවත් වචන",
+        "en": "Meaningful Words"
+      },
+      "romanized_aliases": [
+        "atthapadaṃ"
+      ]
+    },
+    "meditation_and_wisdom": {
+      "id": "meditation_and_wisdom",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "ඣානඤ්ච පඤ්ඤා ච",
+        "si": "ධ්‍යානයත් ප්‍රඥාවත්",
+        "en": "Meditation And Wisdom"
+      },
+      "romanized_aliases": [
+        "jhānañca paññā ca"
+      ]
+    },
+    "mental_thoughts": {
+      "id": "mental_thoughts",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "මනොවිතක්ක",
+        "si": "මනෝවිතර්ක",
+        "en": "Mental Thoughts"
+      },
+      "romanized_aliases": [
+        "manovitakka"
+      ]
+    },
+    "metta_and_confidence": {
+      "id": "metta_and_confidence",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "මෙත්තා ච සද්ධා ච",
+        "si": "මෛත්‍රිය සහ ශ්‍රද්ධාව",
+        "en": "Metta And Confidence"
+      },
+      "romanized_aliases": [
+        "mettā ca saddhā ca"
+      ]
+    },
+    "metta_liberation": {
+      "id": "metta_liberation",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "මෙත්තාචෙතොවිමුත්ති",
+        "si": "මෛත්‍රී චේතෝවිමුක්තිය",
+        "en": "Metta Liberation"
+      },
+      "romanized_aliases": [
+        "mettācetovimutti"
+      ]
+    },
+    "mind_guarded": {
+      "id": "mind_guarded",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "ගුත්තචිත්තං",
+        "si": "රැකගත් සිත",
+        "en": "Mind Guarded"
+      },
+      "romanized_aliases": [
+        "guttacittaṃ"
+      ]
+    },
+    "mind_restraint": {
+      "id": "mind_restraint",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "චිත්තසංවර",
+        "si": "චිත්ත සංවරය",
+        "en": "Mind Restraint"
+      },
+      "romanized_aliases": [
+        "cittasaṃvara"
+      ]
+    },
+    "neutral_feeling": {
+      "id": "neutral_feeling",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "අදුක්ඛමසුඛා වෙදනා",
+        "si": "මැදහත් වේදනාව",
+        "en": "Neutral Feeling"
+      },
+      "romanized_aliases": [
+        "adukkhamasukhā vedanā"
+      ]
+    },
+    "nibbana_with_residue": {
+      "id": "nibbana_with_residue",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "සඋපාදිසෙසා නිබ්බානධාතු",
+        "si": "සෝපාදිශේෂ නිර්වාණ ධාතුව",
+        "en": "Nibbana With Residue"
+      },
+      "romanized_aliases": [
+        "saupādisesā nibbānadhātu"
+      ]
+    },
+    "nibbana_without_residue": {
+      "id": "nibbana_without_residue",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "අනුපාදිසෙසා නිබ්බානධාතු",
+        "si": "අනුපාදිශේෂ නිර්වාණ ධාතුව",
+        "en": "Nibbana Without Residue"
+      },
+      "romanized_aliases": [
+        "anupādisesā nibbānadhātu"
+      ]
+    },
+    "niraya": {
+      "id": "niraya",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "නිරය",
+        "si": "නිරය",
+        "en": "Niraya"
+      },
+      "romanized_aliases": [
+        "niraya"
+      ]
+    },
+    "nonviolence": {
+      "id": "nonviolence",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "අවිහිංසා",
+        "si": "අහිංසාව",
+        "en": "Nonviolence"
+      },
+      "romanized_aliases": [
+        "avihiṃsā"
+      ]
+    },
+    "parental_care": {
+      "id": "parental_care",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "මාතාපිතුපාරිචරියා",
+        "si": "මවුපිය උපස්ථානය",
+        "en": "Parental Care"
+      },
+      "romanized_aliases": [
+        "mātāpitupāricariyā"
+      ]
+    },
+    "parental_neglect": {
+      "id": "parental_neglect",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "මාතාපිතුඅපරිචරියා",
+        "si": "මවුපිය උපස්ථාන නොකිරීම",
+        "en": "Parental Neglect"
+      },
+      "romanized_aliases": [
+        "mātāpituaparicariyā"
+      ]
+    },
+    "perception_of_impermanence": {
+      "id": "perception_of_impermanence",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "අනිච්චසඤ්ඤා",
+        "si": "අනිච්චසඤ්ඤා",
+        "en": "Perception Of Impermanence"
+      },
+      "romanized_aliases": [
+        "aniccasaññā"
+      ]
+    },
+    "persistent_meditation": {
+      "id": "persistent_meditation",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "සතතං ඣානං",
+        "si": "නොකඩවා භාවනා කිරීම",
+        "en": "Persistent Meditation"
+      },
+      "romanized_aliases": [
+        "satataṃ jhānaṃ"
+      ]
+    },
+    "pleasant_feeling": {
+      "id": "pleasant_feeling",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "සුඛා වෙදනා",
+        "si": "සැප වේදනාව",
+        "en": "Pleasant Feeling"
+      },
+      "romanized_aliases": [
+        "sukhā vedanā"
+      ]
+    },
+    "practising_dhamma": {
+      "id": "practising_dhamma",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "ධම්මානුධම්මප්පටිපත්ති",
+        "si": "දහම පිළිපැදීම",
+        "en": "Practising Dhamma"
+      },
+      "romanized_aliases": [
+        "dhammānudhammappaṭipatti"
+      ]
+    },
+    "practising_meditation": {
+      "id": "practising_meditation",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "ඣානභාවනා",
+        "si": "භාවනා පිළිපැදීම",
+        "en": "Practising Meditation"
+      },
+      "romanized_aliases": [
+        "jhānabhāvanā"
+      ]
+    },
+    "practising_path": {
+      "id": "practising_path",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "මග්ගප්පටිපත්ති",
+        "si": "මඟ පිළිපැදීම",
+        "en": "Practising Path"
+      },
+      "romanized_aliases": [
+        "maggappaṭipatti"
+      ]
+    },
+    "purify_mind": {
+      "id": "purify_mind",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "සචිත්තපරියොදපනං",
+        "si": "සිත පිරිසිදු කිරීම",
+        "en": "Purify Mind"
+      },
+      "romanized_aliases": [
+        "sacittapariyodapanaṃ"
+      ]
+    },
+    "remorse": {
+      "id": "remorse",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "විප්පටිසාර",
+        "si": "පසුතැවීම",
+        "en": "Remorse"
+      },
+      "romanized_aliases": [
+        "vippaṭisāra"
+      ]
+    },
+    "renunciation_of_sensuality": {
+      "id": "renunciation_of_sensuality",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "කාමානං සමතික්කමො",
+        "si": "කාමයන් ඉක්මීම",
+        "en": "Renunciation Of Sensuality"
+      },
+      "romanized_aliases": [
+        "kāmānaṃ samatikkamo"
+      ]
+    },
+    "sati_with_effort": {
+      "id": "sati_with_effort",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "සති ච විරියඤ්ච",
+        "si": "සිහිය සහ වීර්යය",
+        "en": "Sati With Effort"
+      },
+      "romanized_aliases": [
+        "sati ca viriyañca"
+      ]
+    },
+    "scentless_flower": {
+      "id": "scentless_flower",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "අගන්ධකං පුප්ඵං",
+        "si": "සුවඳ නැති මල",
+        "en": "Scentless Flower"
+      },
+      "romanized_aliases": [
+        "agandhakaṃ pupphaṃ"
+      ]
+    },
+    "seeking_wise_correction": {
+      "id": "seeking_wise_correction",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "වජ්ජදස්සිනො පණ්ඩිතස්ස සෙවනා",
+        "si": "වරද පෙන්වන නුවණැත්තන් ඇසුර",
+        "en": "Seeking Wise Correction"
+      },
+      "romanized_aliases": [
+        "vajjadassino paṇḍitassa sevanā"
+      ]
+    },
+    "self_mastery": {
+      "id": "self_mastery",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "අත්තානං ජයති",
+        "si": "තමා දිනීම",
+        "en": "Self Mastery"
+      },
+      "romanized_aliases": [
+        "attānaṃ jayati"
+      ]
+    },
+    "sensual_and_becoming_bonds": {
+      "id": "sensual_and_becoming_bonds",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "කාමයොගො ච භවයොගො ච",
+        "si": "කාම යෝගය හා භව යෝගය",
+        "en": "Sensual And Becoming Bonds"
+      },
+      "romanized_aliases": [
+        "kāmayogo ca bhavayogo ca"
+      ]
+    },
+    "sensual_delight": {
+      "id": "sensual_delight",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "රති",
+        "si": "කාම රතිය",
+        "en": "Sensual Delight"
+      },
+      "romanized_aliases": [
+        "rati"
+      ]
+    },
+    "sensual_desire": {
+      "id": "sensual_desire",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "කාම",
+        "si": "කාමය",
+        "en": "Sensual Desire"
+      },
+      "romanized_aliases": [
+        "kāma"
+      ]
+    },
+    "solid_rock": {
+      "id": "solid_rock",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "එකඝනො සෙලො",
+        "si": "ඝන පර්වතය",
+        "en": "Solid Rock"
+      },
+      "romanized_aliases": [
+        "ekaghano selo"
+      ]
+    },
+    "thoughts": {
+      "id": "thoughts",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "විතක්ක",
+        "si": "විතර්ක",
+        "en": "Thoughts"
+      },
+      "romanized_aliases": [
+        "vitakka"
+      ]
+    },
+    "unabandoned_lust_aversion_delusion": {
+      "id": "unabandoned_lust_aversion_delusion",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "අප්පහීනා රාගදොසමොහා",
+        "si": "නොපහ කළ රාග ද්වේෂ මෝහ",
+        "en": "Unabandoned Lust Aversion Delusion"
+      },
+      "romanized_aliases": [
+        "appahīnā rāgadosamohā"
+      ]
+    },
+    "unattractiveness_meditation": {
+      "id": "unattractiveness_meditation",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "අසුභභාවනා",
+        "si": "අශුභ භාවනාව",
+        "en": "Unattractiveness Meditation"
+      },
+      "romanized_aliases": [
+        "asubhabhāvanā"
+      ]
+    },
+    "unstable_mind": {
+      "id": "unstable_mind",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "අනවට්ඨිතචිත්තං",
+        "si": "අස්ථිර සිත",
+        "en": "Unstable Mind"
+      },
+      "romanized_aliases": [
+        "anavaṭṭhitacittaṃ"
+      ]
+    },
+    "unvirtuous_life": {
+      "id": "unvirtuous_life",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "දුස්සීලජීවිතං",
+        "si": "දුශ්ශීල ජීවිතය",
+        "en": "Unvirtuous Life"
+      },
+      "romanized_aliases": [
+        "dussīlajīvitaṃ"
+      ]
+    },
+    "unwise_life": {
+      "id": "unwise_life",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "දුප්පඤ්ඤජීවිතං",
+        "si": "ප්‍රඥාවෙන් තොර ජීවිතය",
+        "en": "Unwise Life"
+      },
+      "romanized_aliases": [
+        "duppaññajīvitaṃ"
+      ]
+    },
+    "virtuous_meditation": {
+      "id": "virtuous_meditation",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "සීලඤ්ච ඣානඤ්ච",
+        "si": "ශීලය හා භාවනාව",
+        "en": "Virtuous Meditation"
+      },
+      "romanized_aliases": [
+        "sīlañca jhānañca"
+      ]
+    },
+    "welfare": {
+      "id": "welfare",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "අත්ථ",
+        "si": "යහපත",
+        "en": "Welfare"
+      },
+      "romanized_aliases": [
+        "attha"
+      ]
+    },
+    "wise_admonition": {
+      "id": "wise_admonition",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "පණ්ඩිතස්ස ඔවාදො",
+        "si": "නුවණැති අවවාදය",
+        "en": "Wise Admonition"
+      },
+      "romanized_aliases": [
+        "paṇḍitassa ovādo"
+      ]
+    },
+    "wise_meditation": {
+      "id": "wise_meditation",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "සපඤ්ඤස්ස ඣානං",
+        "si": "ප්‍රඥාව සහිත භාවනාව",
+        "en": "Wise Meditation"
+      },
+      "romanized_aliases": [
+        "sapaññassa jhānaṃ"
+      ]
+    },
+    "worldly_merit": {
+      "id": "worldly_merit",
+      "type": "Concept",
+      "tier": "contextual_phrase",
+      "names": {
+        "pi": "ඔපධිකං පුඤ්ඤං",
+        "si": "උපධි සහිත පුණ්‍ය ක්‍රියා",
+        "en": "Worldly Merit"
+      },
+      "romanized_aliases": [
+        "opadhikaṃ puññaṃ"
+      ]
+    }
+  }
+}

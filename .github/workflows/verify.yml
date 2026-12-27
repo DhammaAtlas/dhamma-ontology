@@ -1,0 +1,29 @@
+name: Verify Dhamma Ontology
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Run unit and integrity tests
+        run: npm test
+
+      - name: Verify reproducible replay against pinned tipitaka-release-assets
+        run: npm run verify

@@ -1,0 +1,22 @@
+{
+  "name": "@dhamma-atlas/ontology",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared canonical Buddhist concept ontology and multilingual headword registry for the DhammaAtlas ecosystem.",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./canonical": "./ontology/canonical-concepts.json",
+    "./contextual": "./ontology/contextual-phrases.json",
+    "./manifest": "./ontology/manifest.json",
+    "./schema": "./schema/ontology.schema.json"
+  },
+  "scripts": {
+    "build": "node scripts/build-ontology.mjs",
+    "verify": "node scripts/build-ontology.mjs --check",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
