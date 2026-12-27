@@ -20,11 +20,11 @@ const CHECK_ONLY = process.argv.includes('--check');
 
 export const PINNED_SOURCE = {
   repository: 'DhammaAtlas/tipitaka-release-assets',
-  release: 'v151',
-  commit: '39a0544c07c44a73c3fb78d494e302c4548f5452',
+  release: 'v153',
+  commit: '7dc74ff92ff167af92b04ea25aba990af03383f0',
   path: 'data/core_graph.json',
-  url: 'https://raw.githubusercontent.com/DhammaAtlas/tipitaka-release-assets/39a0544c07c44a73c3fb78d494e302c4548f5452/data/core_graph.json',
-  sha256: 'f61b05bca0492ddb91f631c353572d12a94cea346351efdda2ffa781267e4322',
+  url: 'https://raw.githubusercontent.com/DhammaAtlas/tipitaka-release-assets/7dc74ff92ff167af92b04ea25aba990af03383f0/data/core_graph.json',
+  sha256: '1a844a8473b7b1089caf11830fda8ee5be034b87a9ca83cb97a74ed8c851ff08',
 };
 
 const ENTITY_TYPES = new Set(['Concept', 'Person']);
@@ -100,9 +100,10 @@ async function main() {
   const canonicalText = stableJson(canonicalDoc);
   const contextualText = stableJson(contextualDoc);
 
+  const pkg = JSON.parse(fs.readFileSync(path.join(ROOT, 'package.json'), 'utf8'));
   const manifestDoc = {
     schema_version: 1,
-    package_version: '0.1.0',
+    package_version: pkg.version,
     pinned_source: PINNED_SOURCE,
     core_build_id: rawCore.build_id ?? null,
     counts: {

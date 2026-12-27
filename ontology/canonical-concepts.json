@@ -1,10 +1,10 @@
 {
   "schema_version": 1,
   "tier": "canonical",
-  "source_release": "v151",
-  "source_commit": "39a0544c07c44a73c3fb78d494e302c4548f5452",
-  "source_sha256": "f61b05bca0492ddb91f631c353572d12a94cea346351efdda2ffa781267e4322",
-  "count": 203,
+  "source_release": "v153",
+  "source_commit": "7dc74ff92ff167af92b04ea25aba990af03383f0",
+  "source_sha256": "1a844a8473b7b1089caf11830fda8ee5be034b87a9ca83cb97a74ed8c851ff08",
+  "count": 214,
   "concepts": {
     "ahirika": {
       "id": "ahirika",
@@ -1997,6 +1997,32 @@
         "sammāsaṅkappa"
       ]
     },
+    "right_knowledge": {
+      "id": "right_knowledge",
+      "type": "Concept",
+      "tier": "canonical",
+      "names": {
+        "pi": "සම්මාඤාණ",
+        "si": "සම්‍යග් ඥානය",
+        "en": "Right knowledge"
+      },
+      "romanized_aliases": [
+        "sammāñāṇa"
+      ]
+    },
+    "right_liberation": {
+      "id": "right_liberation",
+      "type": "Concept",
+      "tier": "canonical",
+      "names": {
+        "pi": "සම්මාවිමුත්ති",
+        "si": "සම්‍යග් විමුක්තිය",
+        "en": "Right liberation"
+      },
+      "romanized_aliases": [
+        "sammāvimutti"
+      ]
+    },
     "right_livelihood": {
       "id": "right_livelihood",
       "type": "Concept",
@@ -2632,6 +2658,123 @@
       },
       "romanized_aliases": [
         "yoniso manasikāra"
+      ]
+    },
+    "wrong_action": {
+      "id": "wrong_action",
+      "type": "Concept",
+      "tier": "canonical",
+      "names": {
+        "pi": "මිච්ඡාකම්මන්ත",
+        "si": "මිථ්‍යා කර්මාන්තය",
+        "en": "Wrong action"
+      },
+      "romanized_aliases": [
+        "micchākammanta"
+      ]
+    },
+    "wrong_concentration": {
+      "id": "wrong_concentration",
+      "type": "Concept",
+      "tier": "canonical",
+      "names": {
+        "pi": "මිච්ඡාසමාධි",
+        "si": "මිථ්‍යා සමාධිය",
+        "en": "Wrong concentration"
+      },
+      "romanized_aliases": [
+        "micchāsamādhi"
+      ]
+    },
+    "wrong_effort": {
+      "id": "wrong_effort",
+      "type": "Concept",
+      "tier": "canonical",
+      "names": {
+        "pi": "මිච්ඡාවායාම",
+        "si": "මිථ්‍යා ව්‍යායාමය",
+        "en": "Wrong effort"
+      },
+      "romanized_aliases": [
+        "micchāvāyāma"
+      ]
+    },
+    "wrong_intention": {
+      "id": "wrong_intention",
+      "type": "Concept",
+      "tier": "canonical",
+      "names": {
+        "pi": "මිච්ඡාසඞ්කප්ප",
+        "si": "මිථ්‍යා සංකල්පය",
+        "en": "Wrong intention"
+      },
+      "romanized_aliases": [
+        "micchāsaṅkappa"
+      ]
+    },
+    "wrong_knowledge": {
+      "id": "wrong_knowledge",
+      "type": "Concept",
+      "tier": "canonical",
+      "names": {
+        "pi": "මිච්ඡාඤාණ",
+        "si": "මිථ්‍යා ඥානය",
+        "en": "Wrong knowledge"
+      },
+      "romanized_aliases": [
+        "micchāñāṇa"
+      ]
+    },
+    "wrong_liberation": {
+      "id": "wrong_liberation",
+      "type": "Concept",
+      "tier": "canonical",
+      "names": {
+        "pi": "මිච්ඡාවිමුත්ති",
+        "si": "මිථ්‍යා විමුක්තිය",
+        "en": "Wrong liberation"
+      },
+      "romanized_aliases": [
+        "micchāvimutti"
+      ]
+    },
+    "wrong_livelihood": {
+      "id": "wrong_livelihood",
+      "type": "Concept",
+      "tier": "canonical",
+      "names": {
+        "pi": "මිච්ඡාආජීව",
+        "si": "මිථ්‍යා ආජීවය",
+        "en": "Wrong livelihood"
+      },
+      "romanized_aliases": [
+        "micchāājīva"
+      ]
+    },
+    "wrong_mindfulness": {
+      "id": "wrong_mindfulness",
+      "type": "Concept",
+      "tier": "canonical",
+      "names": {
+        "pi": "මිච්ඡාසති",
+        "si": "මිථ්‍යා ස්මෘතිය",
+        "en": "Wrong mindfulness"
+      },
+      "romanized_aliases": [
+        "micchāsati"
+      ]
+    },
+    "wrong_speech": {
+      "id": "wrong_speech",
+      "type": "Concept",
+      "tier": "canonical",
+      "names": {
+        "pi": "මිච්ඡාවාචා",
+        "si": "මිථ්‍යා වචනය",
+        "en": "Wrong speech"
+      },
+      "romanized_aliases": [
+        "micchāvācā"
       ]
     },
     "wrong_view": {

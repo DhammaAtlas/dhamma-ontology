@@ -1,19 +1,19 @@
 # Dhamma Ontology (`@dhamma-atlas/ontology`)
 
-> **Status:** Active v0.1 (Public · MIT) · Pinned to `tipitaka-release-assets` **v151**
+> **Status:** Active v0.2 (Public · MIT) · Pinned to `tipitaka-release-assets` **v153**
 
 Shared canonical Buddhist concept ontology, stable ASCII entity-ID registry, and multilingual headword lookup package for the **DhammaAtlas** ecosystem.
 
-## Current Verified Inventory (v151 Pin)
+## Current Verified Inventory (v153 Pin)
 
 | Tier | Count | Artifact |
 | --- | ---: | --- |
-| Canonical concepts & figures | **203** | [`ontology/canonical-concepts.json`](ontology/canonical-concepts.json) |
+| Canonical concepts & figures | **214** | [`ontology/canonical-concepts.json`](ontology/canonical-concepts.json) |
 | Contextual phrases (separated) | **82** | [`ontology/contextual-phrases.json`](ontology/contextual-phrases.json) |
 | Cryptographic manifest | SHA-256 pinned | [`ontology/manifest.json`](ontology/manifest.json) |
 | JSON Schema (Draft 2020-12) | Validated | [`schema/ontology.schema.json`](schema/ontology.schema.json) |
 
-All records are deterministically decoded from the immutable, quote-free `data/core_graph.json` published in [`DhammaAtlas/tipitaka-release-assets`](https://github.com/DhammaAtlas/tipitaka-release-assets) (commit `39a0544c07c44a73c3fb78d494e302c4548f5452`). No primary-source prose is copied.
+All records are deterministically decoded from the immutable, quote-free `data/core_graph.json` published in [`DhammaAtlas/tipitaka-release-assets`](https://github.com/DhammaAtlas/tipitaka-release-assets) (commit `7dc74ff92ff167af92b04ea25aba990af03383f0`). No primary-source prose is copied.
 
 ## Core Design Principles
 

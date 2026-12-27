@@ -15,9 +15,9 @@ const SINHALA_SCRIPT = /[\u0d80-\u0dff]/u;
 test('manifest SHA-256 digests and counts verify cleanly', () => {
   const res = verifyOntologyIntegrity();
   assert.equal(res.ok, true, res.errors.join('; '));
-  assert.equal(res.manifest.counts.canonical, 203);
+  assert.equal(res.manifest.counts.canonical, 214);
   assert.equal(res.manifest.counts.contextual_phrase, 82);
-  assert.equal(res.manifest.counts.total, 285);
+  assert.equal(res.manifest.counts.total, 296);
 });
 
 test('canonical concepts and contextual phrases are strictly disjoint with valid multilingual fields', () => {
