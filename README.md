@@ -1,6 +1,6 @@
 # Dhamma Ontology (`@dhamma-atlas/ontology`)
 
-> **Status:** Active v0.1 (Private) · Pinned to `tipitaka-release-assets` **v151**
+> **Status:** Active v0.1 (Public · MIT) · Pinned to `tipitaka-release-assets` **v151**
 
 Shared canonical Buddhist concept ontology, stable ASCII entity-ID registry, and multilingual headword lookup package for the **DhammaAtlas** ecosystem.
 

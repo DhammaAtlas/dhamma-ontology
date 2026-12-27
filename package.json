@@ -1,8 +1,13 @@
 {
   "name": "@dhamma-atlas/ontology",
   "version": "0.1.0",
-  "private": true,
+  "license": "MIT",
   "type": "module",
+  "homepage": "https://dhamma-atlas-nibbana.web.app/developers/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/DhammaAtlas/dhamma-ontology.git"
+  },
   "description": "Shared canonical Buddhist concept ontology and multilingual headword registry for the DhammaAtlas ecosystem.",
   "exports": {
     ".": "./src/index.mjs",
