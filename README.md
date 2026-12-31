@@ -2,7 +2,12 @@
 
 > **Status:** Active v0.2 (Public · MIT) · Pinned to `tipitaka-release-assets` **v153**
 
-Shared canonical Buddhist concept ontology, stable ASCII entity-ID registry, and multilingual headword lookup package for the **DhammaAtlas** ecosystem.
+Shared canonical Buddhist concept ontology, stable ASCII entity-ID registry (`dhamma:concept/<id>`), and multilingual headword lookup package for the [**DhammaAtlas**](https://dhamma.lankaatlas.org/) and [**LankaAtlas.org**](https://lankaatlas.org/) ecosystem.
+
+- **Planned Open API Subdomain:** `api.lankaatlas.org` *(in development — package source & schema in this repository)*
+- **LankaAtlas Main Portal:** https://lankaatlas.org/
+- **DhammaAtlas Portal & Quote Verifier:** https://dhamma.lankaatlas.org/ ([`/verify/`](https://dhamma.lankaatlas.org/verify/))
+- **Public Read-Only MCP Endpoint (No API Key):** https://mcp.lankaatlas.org/api/mcp
 
 ## Current Verified Inventory (v153 Pin)
 
@@ -30,6 +35,12 @@ const nibbana = getConcept('nibbana');
 const matches = searchConcepts('තණ්හා');
 const integrity = verifyOntologyIntegrity();
 ```
+
+## Machine-Readable & AI Access
+
+- **Ecosystem Discovery:** [`https://lankaatlas.org/llms.txt`](https://lankaatlas.org/llms.txt) · [`https://lankaatlas.org/llms-full.txt`](https://lankaatlas.org/llms-full.txt) · [`https://lankaatlas.org/ecosystem.json`](https://lankaatlas.org/ecosystem.json) · [`https://lankaatlas.org/sitemap.xml`](https://lankaatlas.org/sitemap.xml)
+- **DhammaAtlas Discovery:** [`https://dhamma.lankaatlas.org/llms.txt`](https://dhamma.lankaatlas.org/llms.txt) · [`https://dhamma.lankaatlas.org/sitemap.xml`](https://dhamma.lankaatlas.org/sitemap.xml)
+- **Public Read-Only MCP Endpoint:** `https://mcp.lankaatlas.org/api/mcp` ([Health](https://mcp.lankaatlas.org/healthz)) — query via `search_concepts`, `get_concept_profile`, and `resolve_urn` (`dhamma:concept/<id>`)
 
 ## Reproduce & Verify
 
